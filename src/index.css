@@ -183,3 +183,75 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+.login-page {
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 420px;
+  background: #191922;
+  padding: 40px;
+  border-radius: 15px;
+  border: 1px solid #292934;
+}
+
+.login-form h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.login-form > p {
+  color: #aaaaaa;
+  margin-bottom: 30px;
+}
+
+.login-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 22px;
+  background: #0b0b0f;
+  border: 1px solid #383844;
+  border-radius: 7px;
+  color: white;
+  font-size: 14px;
+}
+
+.login-form input:focus {
+  outline: 2px solid #e50914;
+  border-color: #e50914;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 13px;
+  background: #e50914;
+  border: none;
+  border-radius: 7px;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.login-form button:hover {
+  background: #b80710;
+}
+
+.login-error {
+  color: #ff6b6b !important;
+  font-size: 13px;
+  margin-bottom: 15px !important;
+}
+
