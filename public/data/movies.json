@@ -1,0 +1,103 @@
+
+[
+  {
+    "id": 1,
+    "title": "Interstellar",
+    "genre": "Sci-Fi",
+    "releaseYear": 2014,
+    "rating": 8.7,
+    "status": "Watched",
+    "description": "A team of explorers travels beyond this galaxy to discover a new home for humanity.",
+    "poster": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Inception",
+    "genre": "Sci-Fi",
+    "releaseYear": 2010,
+    "rating": 8.8,
+    "status": "Watched",
+    "description": "A skilled thief enters people's dreams to steal secrets.",
+    "poster": "https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg"
+  },
+  {
+    "id": 3,
+    "title": "The Dark Knight",
+    "genre": "Action",
+    "releaseYear": 2008,
+    "rating": 9.0,
+    "status": "Watched",
+    "description": "Batman faces the Joker, a criminal mastermind spreading chaos in Gotham.",
+    "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Titanic",
+    "genre": "Romance",
+    "releaseYear": 1997,
+    "rating": 7.9,
+    "status": "Watched",
+    "description": "A young couple from different social backgrounds fall in love aboard a doomed ship.",
+    "poster": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Avengers: Endgame",
+    "genre": "Action",
+    "releaseYear": 2019,
+    "rating": 8.4,
+    "status": "Plan to Watch",
+    "description": "The Avengers unite for a final battle to restore balance to the universe.",
+    "poster": "https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg"
+  },
+  {
+    "id": 6,
+    "title": "The Conjuring",
+    "genre": "Horror",
+    "releaseYear": 2013,
+    "rating": 7.5,
+    "status": "Plan to Watch",
+    "description": "Paranormal investigators help a family experiencing disturbing supernatural events.",
+    "poster": "https://image.tmdb.org/t/p/w500/wVYREutTvI2tmxr6ujrHT704wGF.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Spider-Man: No Way Home",
+    "genre": "Action",
+    "releaseYear": 2021,
+    "rating": 8.2,
+    "status": "Watching",
+    "description": "Peter Parker faces unexpected consequences after his identity is revealed.",
+    "poster": "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Joker",
+    "genre": "Drama",
+    "releaseYear": 2019,
+    "rating": 8.3,
+    "status": "Watched",
+    "description": "A struggling comedian descends into madness in Gotham City.",
+    "poster": "https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Frozen",
+    "genre": "Animation",
+    "releaseYear": 2013,
+    "rating": 7.4,
+    "status": "Plan to Watch",
+    "description": "Two sisters discover the strength of family while facing an icy kingdom.",
+    "poster": "https://image.tmdb.org/t/p/w500/m4uhQ9x0wX0e7v7Y5bY9.jpg"
+  },
+  {
+    "id": 10,
+    "title": "The Matrix",
+    "genre": "Sci-Fi",
+    "releaseYear": 1999,
+    "rating": 8.7,
+    "status": "Watched",
+    "description": "A hacker discovers the truth about the reality he lives in.",
+    "poster": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg"
+  }
+]
