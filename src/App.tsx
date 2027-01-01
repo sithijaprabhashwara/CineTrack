@@ -5,6 +5,9 @@ import ProtectedRoute from "./components/ProtectedRoute";
 import Movies from "./pages/Movies";
 import Dashboard from "./pages/Dashboard";
 import Login from "./pages/Login";
+import AddMovie from "./pages/AddMovie";
+import EditMovie from "./pages/EditMovie";
+
 
 function App() {
   return (
@@ -17,6 +20,8 @@ function App() {
         <Route element={<ProtectedRoute />}>
           <Route path="/" element={<Dashboard />} />
           <Route path="/movies" element={<Movies />} />
+          <Route path="/add-movie" element={<AddMovie />} />
+          <Route path="/edit-movie/:id" element={<EditMovie />} />
         </Route>
 
         <Route path="*" element={<h1>404 - Page Not Found</h1>} />

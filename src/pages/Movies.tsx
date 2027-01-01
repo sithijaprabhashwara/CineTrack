@@ -1,4 +1,3 @@
-
 import { useEffect } from "react";
 import MovieCard from "../components/MovieCard";
 import { useMovieStore } from "../store/movieStore";
@@ -7,8 +6,10 @@ function Movies() {
   const { movies, loading, error, loadMovies } = useMovieStore();
 
   useEffect(() => {
+  if (movies.length === 0) {
     loadMovies();
-  }, [loadMovies]);
+  }
+}, [movies.length, loadMovies]);
 
   if (loading) {
     return <p>Loading movies...</p>;
